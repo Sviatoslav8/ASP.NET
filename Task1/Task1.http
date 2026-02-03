@@ -1,0 +1,45 @@
+@Task1_HostAddress = http://localhost:5064
+
+GET {{Task1_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{Task1_HostAddress}}/api/v1/customers?search=birthYear
+Accept: application/json
+
+###
+
+POST {{Task1_HostAddress}}/api/v1/customers
+Accept: application/json
+Content-Type: application/json
+
+{
+    "id": 10,
+    "name": "Oleg",
+    "birthYear": "2008"
+}
+
+###
+
+GET {{Task1_HostAddress}}/api/v1/customers/2
+Accept: application/json
+
+###
+
+DELETE {{Task1_HostAddress}}/api/v1/customers/4
+Accept: application/json
+
+###
+
+PUT {{Task1_HostAddress}}/api/v1/customers/3
+Accept: application/json
+Content-Type: application/json
+
+{
+    "name": "Bogdan",
+    "birtYear": 2009
+}
+
+###
+
